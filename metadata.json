@@ -1,0 +1,16 @@
+{
+  "name": "GOLDSOL",
+  "symbol": "GLS",
+  "description": "GOLDSOL (GLS) - Official Token on Solana Network",
+  "image": "https://raw.githubusercontent.com/liawenda/goldsol-metadata/main/logo.png.jpg",
+  "attributes": [],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/liawenda/goldsol-metadata/main/logo.png.jpg",
+        "type": "image/jpeg"
+      }
+    ],
+    "category": "image"
+  }
+}
